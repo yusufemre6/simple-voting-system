@@ -1,0 +1,20 @@
+{
+  "name": "simple-voting-system-tests",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run -c vitest.config.mjs -- --manifest ./Clarinet.toml",
+    "deploy:testnet": "tsx scripts/deploy-testnet.ts",
+    "deploy:mainnet": "tsx scripts/deploy-mainnet.ts"
+  },
+  "devDependencies": {
+    "@hirosystems/clarinet-sdk": "^3.5.0",
+    "@stacks/transactions": "^7.2.0",
+    "@types/node": "^20.19.11",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4",
+    "vitest-environment-clarinet": "^2.3.0"
+  }
+}
